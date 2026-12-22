@@ -77,4 +77,4 @@ st.pyplot(fig)
 
 # 7. Thông tin người tạo ứng dụng (chữ nhỏ ở cuối trang)
 st.markdown("---")
-st.caption("Người tạo ứng dụng: Nguyễn Thị Kim Chi | MSSV: MSSV_CUA_BAN")
+st.caption("Người tạo ứng dụng: Nguyễn Thị Kim Chi | MSSV: 044308005221")
